@@ -1,3 +1,5 @@
+Planned features and their expected release version. 
+
 ## 0.1.0 release 
 
 - Config system
