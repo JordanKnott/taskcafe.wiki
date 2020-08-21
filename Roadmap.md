@@ -3,6 +3,7 @@
 - Config system
 - User roles and permission system
 - Bug fixes and design changes
+- polling
 
 ## 0.2.0 release
 
@@ -36,3 +37,5 @@
 - archive first instead of delete
 - task repeating
 - gantt chart with swim lanes
+- bullet list like view? 
+- wiki section
