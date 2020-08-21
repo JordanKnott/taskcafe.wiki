@@ -43,3 +43,4 @@ Planned features and their expected release version.
 - bullet list like view? 
 - wiki section
 - github integration 
+- ability to have a start date, an end date, or a date & end date on tasks
