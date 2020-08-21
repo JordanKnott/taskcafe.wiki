@@ -39,3 +39,4 @@
 - gantt chart with swim lanes
 - bullet list like view? 
 - wiki section
+- github integration 
