@@ -11,6 +11,7 @@
 - Notification system
 - Task filtering & sorting
 - List actions
+- my tasks view
 
 ## 0.3.0 release
 
