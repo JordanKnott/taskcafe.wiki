@@ -1,4 +1,4 @@
-Planned features and their expected release version. 
+Planned features and their expected release version. Subject to change!
 
 ## 0.1.0 release 
 
@@ -8,7 +8,7 @@ Planned features and their expected release version.
 
 ## 0.2.0 release
 
-- polling
+- polling (real time updates?)
 - Task comments and activity log
 - Notification system
 - Task filtering & sorting
@@ -16,6 +16,7 @@ Planned features and their expected release version.
 - my tasks view
 - better login form UI
 - ability to change initials & name in user profile settings
+
 ## 0.3.0 release
 
 - calendar view
