@@ -14,6 +14,7 @@ Planned features and their expected release version.
 - Task filtering & sorting
 - List actions
 - my tasks view
+- better login form UI
 
 ## 0.3.0 release
 
