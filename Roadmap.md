@@ -5,10 +5,10 @@ Planned features and their expected release version.
 - Config system
 - User roles and permission system
 - Bug fixes and design changes
-- polling
 
 ## 0.2.0 release
 
+- polling
 - Task comments and activity log
 - Notification system
 - Task filtering & sorting
