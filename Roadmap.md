@@ -48,3 +48,5 @@ Planned features and their expected release version. Subject to change!
 - wiki section
 - github integration 
 - ability to have a start date, an end date, or a date & end date on tasks
+
+- clean up dependencies & decrease client bundle size
