@@ -23,6 +23,7 @@ Planned features and their expected release version. Subject to change!
 - due date notification & reminders
 - project favorites
 - team settings
+- load route components on demand
 
 ## 0.4.0 release
 
