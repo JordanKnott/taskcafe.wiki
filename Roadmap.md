@@ -21,6 +21,7 @@ Planned features and their expected release version.
 - calendar view
 - due date notification & reminders
 - project favorites
+- team settings
 
 ## 0.4.0 release
 
