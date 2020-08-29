@@ -1,17 +1,11 @@
 Planned features and their expected release version. Subject to change!
 
-## 0.1.0 release 
-
-- Config system
-- User roles and permission system
-- Bug fixes and design changes
-
 ## 0.2.0 release
 
 - polling (real time updates?)
 - Task comments and activity log
 - Notification system
-- Task filtering & sorting
+- ~Task filtering & sorting~
 - List actions
 - my tasks view
 - better login form UI
