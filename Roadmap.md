@@ -18,6 +18,7 @@ Planned features and their expected release version. Subject to change!
 - project favorites
 - team settings
 - load route components on demand
+- redesign project finder
 
 ## 0.4.0 release
 
