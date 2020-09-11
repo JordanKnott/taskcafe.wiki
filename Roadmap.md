@@ -9,7 +9,7 @@ Planned features and their expected release version. Subject to change!
 - ~List actions~
 - my tasks view
 - better login form UI
-- ability to change initials & name in user profile settings
+- ~ability to change initials & name in user profile settings~
 
 ## 0.3.0 release
 
