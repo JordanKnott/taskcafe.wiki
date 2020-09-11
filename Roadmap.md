@@ -4,11 +4,11 @@ Planned features and their expected release version. Subject to change!
 
 - ~polling (real time updates?)~
 - Task comments and activity log
-- Notification system
+- ~Notification system~ **Push to a 0.3.0 release**
 - ~Task filtering & sorting~
 - ~List actions~
-- my tasks view
-- better login form UI
+- ~my tasks view~ **Push to a 0.3.0 release**
+- ~better login form UI~ **Push to a 0.3.0 release**
 - ~ability to change initials & name in user profile settings~
 
 ## 0.3.0 release
