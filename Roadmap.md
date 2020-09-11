@@ -2,11 +2,11 @@ Planned features and their expected release version. Subject to change!
 
 ## 0.2.0 release
 
-- polling (real time updates?)
+- ~polling (real time updates?)~
 - Task comments and activity log
 - Notification system
 - ~Task filtering & sorting~
-- List actions
+- ~List actions~
 - my tasks view
 - better login form UI
 - ability to change initials & name in user profile settings
