@@ -10,8 +10,9 @@ Planned features and their expected release version. Subject to change!
 - team settings
 - load route components on demand
 - redesign project finder
-- fix: issue [#39](https://github.com/JordanKnott/taskcafe/issues/39)
-- debt: replace moment.js with day.js
+- outline feature
+- ~fix: issue [#39](https://github.com/JordanKnott/taskcafe/issues/39)~
+- ~debt: replace moment.js with day.js~
 
 
 ## 0.4.0 release
@@ -34,7 +35,6 @@ Planned features and their expected release version. Subject to change!
 - archive first instead of delete
 - task repeating
 - gantt chart with swim lanes
-- bullet list like view? 
 - wiki section
 - github integration 
 - ability to have a start date, an end date, or a date & end date on tasks
