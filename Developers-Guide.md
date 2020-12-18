@@ -45,7 +45,7 @@ src/
 
 #### Tools used
 
-- [sqlc](https://github.com/kyleconroy/sqlc) for converting SQL query files into Golang code
+- [sqlc](https://github.com/kyleconroy/sqlc) for converting SQL query files into Golang code **(1.6+ required)**
 - [gqlgen](https://github.com/99designs/gqlgen) for converting graphql schema files into Golang code
 
 #### Directory structure
