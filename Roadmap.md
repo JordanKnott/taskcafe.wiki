@@ -1,6 +1,6 @@
 Planned features and their expected release version. Subject to change!
 
-## 0.3.0 release
+## 0.4.0 release
 - Notification system
 - Make sure tasks, projects, task groups, etc data is validated (e.g no space only project names)
 - my tasks view
@@ -11,12 +11,6 @@ Planned features and their expected release version. Subject to change!
 - load route components on demand
 - redesign project finder
 - outline feature
-- ~fix: issue [#39](https://github.com/JordanKnott/taskcafe/issues/39)~
-- ~debt: replace moment.js with day.js~
-
-
-## 0.4.0 release
-
 - calendar view
 - list view
 - personal boards
