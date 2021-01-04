@@ -12,7 +12,7 @@ Planned features and their expected release version. Subject to change!
 - load route components on demand
 - archive first instead of delete
 
-## 0.4.0 release
+## 0.5.0 release
 - Notification system
 - due date notification & reminders
 - project favorites
