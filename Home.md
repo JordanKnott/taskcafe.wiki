@@ -11,6 +11,8 @@ Welcome to the Taskcafe wiki!
 - [ubuntu](https://github.com/JordanKnott/taskcafe/wiki/Installation-(ubuntu-debian))
 - [unraid](https://github.com/JordanKnott/taskcafe/wiki/Installation-(Unraid))
 
+There is a repo of installation scripts that can be [found here](https://github.com/obiequack/taskcafe-inst/). __note: these scripts are from a 3rd party.__
+
 # Link to useful configs:
 
 - [nginx proxy for docker](https://github.com/JordanKnott/taskcafe/wiki/Nginx-Reverse-Proxy-Config)
